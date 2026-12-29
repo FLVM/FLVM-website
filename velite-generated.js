@@ -274,7 +274,7 @@ export const PlacesSchema = s.object({
     .object({ src: s.string(), alt: s.string(), legend: s.markdown().optional().nullable() })
     .optional()
     .nullable(),
-  body: s.markdown().optional().nullable(),
+  body: s.markdown().nullable(),
   address: s.object({
     name: s.string().optional().nullable(),
     street: s.string().optional().nullable(),

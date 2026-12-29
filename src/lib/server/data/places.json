@@ -4,9 +4,10 @@
     "name": "L'atelier de cuisine",
     "image": {
       "src": "/uploads/places/la-cantine.jpg",
-      "alt": "Façade du restaurant associatif \"La Canntine\"",
+      "alt": "Façade du restaurant associatif \"La Cantine\"",
       "legend": ""
     },
+    "body": "",
     "address": {
       "name": "La Cantine",
       "street": "192, rue Eau deRobec",
@@ -25,6 +26,7 @@
       "alt": "Façade de l'atelier de pâtisserie",
       "legend": ""
     },
+    "body": "<p>L'atelier de pâtisserie accueille les cours de pâtisserie pour adultes et enfants.</p>",
     "address": {
       "name": "L'atelier de pâtisserie",
       "street": "2 place du 39éme régiment d'infanterie",
